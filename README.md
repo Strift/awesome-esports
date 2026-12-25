@@ -81,6 +81,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) - A Windows app that turns esports and gaming stream VODs from Twitch, Kick and YouTube into captioned vertical highlight clips.
 - [Esport Team Logos](https://github.com/lootmarket/esport-team-logos) - A database of Esports teams logos.
+- [Reaction Time Test](https://z-ax.com/mindspeed/reaction-time-test/) - A free in-browser visual reaction time test in milliseconds, with false starts discarded and an average and best score over repeated attempts.
 - [TeamTavern](https://github.com/bklaric/team-tavern) - A website for finding players, groups and communities to play with.
 
 **Counter-Strike: Global Offensive**
