@@ -86,6 +86,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 **Counter-Strike: Global Offensive**
 
 - [Boltobserv](https://github.com/boltgolt/boltobserv) - An external Counter-Strike: Global Offensive radar for observers.
+- [DECOY](https://github.com/HATS-ICT/decoy) - A Python simulator that abstracts Counter-Strike: Global Offensive rounds into waypoint-level movement decisions for multi-agent strategy research.
 
 **Dota 2**
 
