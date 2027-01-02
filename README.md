@@ -79,6 +79,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 
 > Applications and general-purpose tooling.
 
+- [browser-refresh-rate-frametime-bench](https://github.com/yhlzluo/browser-refresh-rate-frametime-bench) - Zero-dependency browser utility for measuring display refresh rate (Hz), p99 1% low frame times, VSync jitter, and motion blur.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) - A Windows app that turns esports and gaming stream VODs from Twitch, Kick and YouTube into captioned vertical highlight clips.
 - [Esport Team Logos](https://github.com/lootmarket/esport-team-logos) - A database of Esports teams logos.
 - [TeamTavern](https://github.com/bklaric/team-tavern) - A website for finding players, groups and communities to play with.
